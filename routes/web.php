@@ -16,7 +16,27 @@ use Illuminate\Support\Facades\Route;
 */
 
 Route::get('/', function () {
-    return view('welcome');
+    return view('kelompok2.home');
+});
+
+Route::get('/fawaz', function () {
+    return view('kelompok2.fawaz');
+});
+
+Route::get('/bian', function () {
+    return view('kelompok2.bian');
+});
+
+Route::get('/sheira', function () {
+    return view('kelompok2.sheira');
+});
+
+Route::get('/raya', function () {
+    return view('kelompok2.raya');
+});
+
+Route::get('/putra', function () {
+    return view('kelompok2.putra');
 });
 
 Route::get('/dashboard', function () {
