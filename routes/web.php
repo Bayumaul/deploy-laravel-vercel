@@ -16,7 +16,27 @@ use Illuminate\Support\Facades\Route;
 */
 
 Route::get('/', function () {
-    return view('welcome');
+    return view('index');
+})->name('home');
+
+Route::get('biodata/syifa', function () {
+    return view('biodata/syifa');
+});
+
+Route::get('biodata/ratu', function () {
+    return view('biodata/ratu');
+});
+
+Route::get('biodata/rifki', function () {
+    return view('biodata/rifki');
+});
+
+Route::get('biodata/neval', function () {
+    return view('biodata/neval');
+});
+
+Route::get('biodata/fauzanm', function () {
+    return view('biodata/fauzanm');
 });
 
 Route::get('/dashboard', function () {
