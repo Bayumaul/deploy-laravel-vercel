@@ -19,6 +19,27 @@ Route::get('/', function () {
     return view('welcome');
 });
 
+Route::get('biodata/rehan', function () {
+    return view('biodata/rehan');
+});
+
+Route::get('biodata/nizar', function () {
+    return view('biodata/nizar');
+});
+
+Route::get('biodata/aurel', function () {
+    return view('biodata/aurel');
+});
+
+Route::get('biodata/tian', function () {
+    return view('biodata/tian');
+});
+
+Route::get('biodata/nabila', function () {
+    return view('biodata/nabila');
+});
+
+
 Route::get('/dashboard', function () {
     return view('dashboard');
 })->middleware(['auth', 'verified'])->name('dashboard');
